@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Burger Palace | Menú</title>
+
+    <!-- Importacion de GoogleFonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+        rel="stylesheet">
+
+    <!-- Seteo de icono -->
+    <link rel="icon" href="/assets/icono.png">
+
+    <!-- Importacion de archivo CSS (Estilos) -->
+    <link rel="stylesheet" href="./index.css">
+
+    <script src = "pages/carrito/carrito.js"></script>
+    <script defer src = "./index.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <div class = "contenedor-header-izq">
+            <img id="icono-principal" src="./assets/icono.png" alt="Logo Hamburguesería" />
+            <h1 id="titulo-principal">Burger Palace</h1>
+            <span id = "nombre-alumno">Fabian Kwak</span>
+        </div>
+        <div class = "contenedor-header-der">
+            <nav id="listado-opciones">
+                <a href="">Inicio</a>
+                <a href="#hamburguesas">Hamburguesas</a>
+                <a href="#bebidas">Bebidas</a>
+                <a href="#tragos">Tragos</a>
+                <a href="./pages/carrito/carrito.html">Mi carrito</a>
+            </nav>
+        </div>
+    </header>
+    <!-- Contenido principal de la pagina -->
+    <main>
+        <!-- Seccion de Hamburguesas -->
+        <section id="hamburguesas">
+            <h2 class="h2-separador">Hamburguesas 🍔</h2>
+            <div>
+                <input type="text" placeholder="Buscar..." id="barra-busqueda-ham">
+                <button id="btn-ordenar-asc-ham">Ordenar por precio menor - mayor</button>
+            </div>
+            <ul id="listado-hamburguesas">
+                
+            </ul>
+        </section>
+
+        <!-- Seccion de Bebidas -->
+        <section id="bebidas">
+            <h2 class="h2-separador">Bebidas 🍺</h2>
+            <div>
+                <input type="text" placeholder="Buscar..." id="barra-busqueda-beb">
+                <button id="btn-ordenar-asc-beb">Ordenar por precio menor - mayor</button>
+            </div>
+            <ul id="listado-bebidas">
+                
+            </ul>
+        </section>
+
+        <!-- Seccion de Tragos -->
+        <section id="tragos">
+            <h2 class="h2-separador">Tragos 🍸</h2>
+            <div>
+                <input type="text" placeholder="Buscar..." id="barra-busqueda-tra">
+                <button id="btn-ordenar-asc-tra">Ordenar por precio menor - mayor</button>
+            </div>
+            <ul id="listado-tragos">
+                
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Todos los derechos reservados | Burger Palace 2026</p>
+    </footer>
+
+</body>
+
+</html>

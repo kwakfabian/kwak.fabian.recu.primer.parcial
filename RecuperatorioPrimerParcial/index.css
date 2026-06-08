@@ -1,0 +1,204 @@
+/* --- Estilos generales --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-naranja : rgb(202, 144, 19);
+    --color-grisoscuro : rgb(128, 128, 128);
+    --color-negro: rgb(0, 0, 0);
+    --color-fondo: rgb(16, 16, 16);
+    --color-blanco: rgb(255, 255, 255);
+
+
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-optical-sizing: auto;
+    background-color: var(--color-fondo);
+
+}
+
+ul {
+    padding: 0px;
+}
+
+li {
+    list-style: none;
+}
+
+/* --- Estilos Header (encabezado) --- */
+header {
+    display: flex;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px var(--color-negro);
+    background-color: var(--color-negro);
+    white-space: nowrap;
+    justify-content: space-between;
+}
+
+.contenedor-header-izq{
+    display: flex;
+    align-items:center;
+}
+
+.contenedor-header-der{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#nombre-alumno{
+    color: var(--color-blanco);
+    display: flex;
+    align-items: center;
+    height: 55px;
+    padding-top: 15px;
+}
+
+#icono-principal {
+    width: 55px;
+    height: 55px;
+}
+
+#titulo-principal {
+    color: var(--color-blanco);
+    font-size: 28px;
+    padding-top: 10px;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+#listado-opciones {
+    display: flex;
+    align-items: center;
+    height: 55px;
+    padding-top: 15px;
+}
+
+a {
+    margin-left: 15px;
+    margin-right: 15px;
+    text-decoration: none;
+    color: var(--color-blanco);
+    font-size: 17px;
+}
+
+a:hover {
+    color: rgb(128, 128, 128);
+}
+ 
+/* --- Estilos Main (contenido) --- */
+.h2-separador {
+    background-color: var(--color-negro);
+    padding: 10px;
+    color: var(--color-blanco);
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#listado-hamburguesas,
+#listado-bebidas,
+#listado-tragos {
+    display: flex;
+    justify-content: center;
+}
+
+#barra-busqueda-ham,
+#barra-busqueda-beb,
+#barra-busqueda-tra{
+    width: 15%;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+}
+
+#btn-ordenar-asc-ham,
+#btn-ordenar-asc-beb,
+#btn-ordenar-asc-tra{
+    background-color: #FF7B00;
+    color: var(--color-blanco);
+    height: 30px;
+    width: 12%;
+    border-radius: 8px;
+    border: none;
+}
+
+#btn-ordenar-asc-ham:hover,
+#btn-ordenar-asc-beb:hover,
+#btn-ordenar-asc-tra:hover{
+    background-color: #E66D00;
+}
+
+.li-hamburguesa,
+.li-bebida,
+.li-tragos {
+    color: var(--color-blanco);
+    width: 250px;
+    height: 440px;
+    border-radius: 25px;
+    background-color: var(--color-negro);
+    margin:20px
+}
+
+.img-producto {
+    margin: 15px;
+    width: 84.5%;
+    height: 35%;
+    
+}
+
+.nombre-producto {
+    text-align: center;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.precio-producto{
+    font-weight: 600;
+    margin-bottom: 10px;
+    color : var(--color-naranja);
+    padding-left : 15px;
+
+}
+
+.descripcion-producto {
+    min-height: 110px;
+    max-height: 110px;
+    color : var(--color-grisoscuro);
+    padding-left : 15px;
+    padding-right: 15px;
+}
+
+.contenedor-btn-agregar{
+    display: flex;
+    margin-top: 15px;
+    justify-content: center;
+}
+
+.btn-agregar-producto {
+    padding: 5px;
+    height: 40px;
+    background-color: green;
+    border-radius: 8px;
+    border: none;
+    color: var(--color-blanco);
+    cursor: pointer;
+}
+
+
+
+
+footer {
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+}
